@@ -376,16 +376,16 @@
     },
     "dev.pluscord.quest-completer": {
       "name": "Completador de missões",
-      "description": "Detecta missões do Discord já aceitas e envia progresso automático para vídeos e jogos (PLAY_ON_DESKTOP).",
+      "description": "Detecta missões do Discord já aceitas e completa automaticamente vídeos, minigames (PLAY_ACTIVITY) e jogos (PLAY_ON_DESKTOP).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.20"
+        "latest": "0.3.21"
       },
       "versions": {
-        "0.3.20": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.20.zip",
-          "sha256": "a1d7d0eab4780e11465c017abc963b6cd7e55348272c6a9e11cbe9cc891c28bc",
-          "size": 10265,
+        "0.3.21": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.21.zip",
+          "sha256": "9b64e20deb3c05750f6148b30505c890314829cb56b5186fe0336926599ea023",
+          "size": 11682,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
