@@ -211,13 +211,26 @@
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
         "0.3.12": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.12.zip",
           "sha256": "f8a88103d0ef6d2049cd8bee4c384de641c76675609cfcd6cbf4804b1349318b",
           "size": 7728,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.13.zip",
+          "sha256": "57cd3efa165cbe919fe300c3d317bc6d7a054f69ad71ee5a1633f48919759499",
+          "size": 7685,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -349,7 +362,7 @@
       "description": "Mostra os dispositivos informados pela presença atual do Discord, sem armazenar histórico.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
         "0.3.12": {
@@ -364,21 +377,47 @@
               "version": "*"
             }
           }
+        },
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.platform-indicators@0.3.13.zip",
+          "sha256": "2c215033fe7ff10b08c45fdbd69a0e38f1f35773b9da53ad7a421025847aa90f",
+          "size": 6158,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
     "dev.pluscord.profile-tools": {
       "name": "Atalhos de Perfil & Snowflake",
-      "description": "Mostra data de criação da conta e da mensagem via Snowflake offline, além de abrir avatar e banner em HD ao segurar mensagens.",
+      "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
         "0.3.12": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.12.zip",
           "sha256": "0f34bb7c5f84f5dcf786c57a24a9d5737fafc8780f41c959397fc3d4809fb05a",
           "size": 3668,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.13.zip",
+          "sha256": "b0702ac0452b8211d4b6d4db45dc8de3d7ceae08049b768543cce8ab734a54fb",
+          "size": 5205,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
