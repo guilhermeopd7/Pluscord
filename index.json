@@ -351,6 +351,29 @@
         }
       }
     },
+    "dev.pluscord.quest-completer": {
+      "name": "Completador de missões",
+      "description": "Detecta missões do Discord já aceitas e envia progresso automático para vídeos e jogos (PLAY_ON_DESKTOP).",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.12"
+      },
+      "versions": {
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.12.zip",
+          "sha256": "bb2da0f377db601bfe8e364b682c7beb42bda34d07e093e8f0a0570c1ec6bcd6",
+          "size": 7600,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.pluscord.quote-tools": {
       "name": "Formatar citações",
       "description": "Prepara citações no formato Markdown.",
