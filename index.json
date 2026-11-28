@@ -74,10 +74,10 @@
     },
     "dev.pluscord.custom-rpc": {
       "name": "Atividade personalizada",
-      "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos, cronômetro e botões.",
+      "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos (inclusive direto do chat), cronômetro e botões.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.15"
       },
       "versions": {
         "0.3.12": {
@@ -97,6 +97,32 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.13.zip",
           "sha256": "04e2545855dc746183a5a745ad57c5f7804e921411328d4d0bba6d5e2f265a3e",
           "size": 8092,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.14.zip",
+          "sha256": "239027f6b7db48bd3113c65757f317d8446f21dbe3c3d39a59c67a0a57788330",
+          "size": 8621,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.15.zip",
+          "sha256": "417fe920ceca7c00ab1b3eb22c527f0c1966eee910a0058b43facf0d52b4c408",
+          "size": 10610,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
