@@ -72,6 +72,29 @@
         }
       }
     },
+    "dev.pluscord.custom-rpc": {
+      "name": "Atividade personalizada",
+      "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos, cronômetro e botões.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.12"
+      },
+      "versions": {
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.12.zip",
+          "sha256": "122ad3c9ba8d18eca72a7b895eb3a74eb7317c1ed46bb5e8f597046b717ef5a8",
+          "size": 7994,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.pluscord.draft-guard": {
       "name": "Rascunhos salvos",
       "description": "Recupera rascunhos próprios no chat, com backup automático local experimental e opcional.",
