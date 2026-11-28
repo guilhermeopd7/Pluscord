@@ -77,13 +77,26 @@
       "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos, cronômetro e botões.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
         "0.3.12": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.12.zip",
           "sha256": "122ad3c9ba8d18eca72a7b895eb3a74eb7317c1ed46bb5e8f597046b717ef5a8",
           "size": 7994,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.13.zip",
+          "sha256": "04e2545855dc746183a5a745ad57c5f7804e921411328d4d0bba6d5e2f265a3e",
+          "size": 8092,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
