@@ -376,16 +376,16 @@
     },
     "dev.pluscord.quest-completer": {
       "name": "Completador de missões",
-      "description": "Detecta missões do Discord já aceitas, completa vídeos, minigames (PLAY_ACTIVITY) e jogos (PLAY_ON_DESKTOP) e mostra pílula flutuante de progresso.",
+      "description": "Detecta missões aceitas do Discord, executa até 4 missões em paralelo (vídeos, minigames e jogos) e exibe pílula flutuante de progresso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.22"
+        "latest": "0.3.23"
       },
       "versions": {
-        "0.3.22": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.22.zip",
-          "sha256": "bb0279c5ae5a3537cbdd7644c3b57cfa7eac0bbe8969ddc197ebb93196f396ec",
-          "size": 13495,
+        "0.3.23": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.23.zip",
+          "sha256": "c17f6006213ca96c2893cfc9ea674d38616f9b0a75ff41efc597cb2454bc9878",
+          "size": 13815,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
