@@ -356,13 +356,13 @@
       "description": "Detecta missões do Discord já aceitas e envia progresso automático para vídeos e jogos (PLAY_ON_DESKTOP).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.18"
+        "latest": "0.3.19"
       },
       "versions": {
-        "0.3.18": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.18.zip",
-          "sha256": "c9aeb0866223cc53ce978c11eb4b727f074c1aa8951468b2526ab7a848fe13da",
-          "size": 9887,
+        "0.3.19": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.19.zip",
+          "sha256": "de2d07f9ea62ca8b3dbce00c761b664b4ced00bcc2b45115cdb4560ace95a10a",
+          "size": 10254,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
