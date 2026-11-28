@@ -287,13 +287,13 @@
       "description": "Diagnóstico local da ponte Kotlin. Não traduz nem acessa mensagens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.1.2"
+        "latest": "0.1.3"
       },
       "versions": {
-        "0.1.2": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.native-probe@0.1.2.zip",
-          "sha256": "27fe2f3b35504e263fbbf7e8b92dbfcc6db46e4c48a017a7d9023068ab002f57",
-          "size": 20341,
+        "0.1.3": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.native-probe@0.1.3.zip",
+          "sha256": "7b9a395db615e05a1f9ee394c479b9fd9cc9147e9d93c8c1c06ab8748231dceb",
+          "size": 20299,
           "dependencies": {
             "valenced.api": {
               "version": ">=1.0.0 <2.0.0"
