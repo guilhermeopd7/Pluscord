@@ -77,13 +77,13 @@
       "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.22"
+        "latest": "0.3.23"
       },
       "versions": {
-        "0.3.22": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.22.zip",
-          "sha256": "4dc9b102f91f60fbd418d4ef292283802ac86630ffe37b18214b229d519bbb1a",
-          "size": 17740,
+        "0.3.23": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.23.zip",
+          "sha256": "6a3f2abeadf423080c35a4d86c6c611a9cedf755447925cdbc003385ceb8b991",
+          "size": 20591,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
