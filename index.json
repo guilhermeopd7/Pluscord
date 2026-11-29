@@ -172,13 +172,13 @@
       "description": "Alterna jogos reais detectáveis com limite diário aleatório (3–8/dia), madrugada probabilística (mais chance sex/sáb), sessões curtas/médias/longas e pausas por horário.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.16"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.16.zip",
-          "sha256": "c21933a539ff8130a8a64217ff358c298e34ed207a937e06fecc4cb029ac5a4a",
-          "size": 8260,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.17.zip",
+          "sha256": "f50760aa6ab2e013d78f83ec4768ae0228b62e48769140d529b4a049375c7779",
+          "size": 8322,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -402,13 +402,13 @@
       "description": "Detecta missões aceitas do Discord, encadeia automaticamente, permite 1x a 4x simultâneas e exibe pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.30"
+        "latest": "0.3.31"
       },
       "versions": {
-        "0.3.30": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.30.zip",
-          "sha256": "c1e92a6a3852ca23790bc0b2cd3a10f62630125a6fff82ee5309f0bb0f8fe432",
-          "size": 15513,
+        "0.3.31": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.31.zip",
+          "sha256": "43c24464f0734dbdea5aa98456e4ea307daded9c257b5ae3bf26f7e9a4b80a63",
+          "size": 15501,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
