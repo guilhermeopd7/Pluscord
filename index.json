@@ -402,13 +402,13 @@
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.16"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.16.zip",
-          "sha256": "be84f207002ee0ede8da8afcc383b32a530371632f3a6a9c89b9e0d58f16388c",
-          "size": 7664,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.17.zip",
+          "sha256": "318483e65c83b58d30d71931aaff5b1808698fca779cb96c6f263c77ec4539d0",
+          "size": 9098,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -425,13 +425,13 @@
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.17.zip",
-          "sha256": "d1a54d6ff6988f16a26c35c7c8fb53c2e27a074235ac6103ffa643054fc2e20a",
-          "size": 7966,
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.18.zip",
+          "sha256": "a8fb9e46fb2a971096402492fb3c1e8428887a7e6f0d5696c0c845bbd216998e",
+          "size": 8351,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
