@@ -310,13 +310,13 @@
       "description": "Editor opcional de cores com prévia, contraste e salvamento local.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.14.zip",
-          "sha256": "de175134eb8ae9f356718b3fdfdf8dd602c37f36acb71388f255cff02addc1ff",
-          "size": 6993,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.15.zip",
+          "sha256": "62199240aacc14a486db237fd863f4039009b4dbf35d7107bfca7eb55071796d",
+          "size": 7460,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
