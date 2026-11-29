@@ -8,13 +8,13 @@
       "description": "Mostra o tempo mínimo observado da sua conexão no painel de voz e permite simular estimativas nas configurações.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.12.zip",
-          "sha256": "a3e8eb5784f242bdae2954d50da4f0ef5b955cf0b2333dcefb82316c25f32d60",
-          "size": 3137,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.13.zip",
+          "sha256": "b08eaecde5e1d5efe287db12c22f2d41238f5379909f4623c85d9bbaa0992b83",
+          "size": 3126,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -38,29 +38,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.cat@0.3.13.zip",
           "sha256": "5c70a2b398a6c942db75b1e07ddec44a0bdb35ad236606615099426f560fb792",
           "size": 28104,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.code-block": {
-      "name": "Criar blocos de código",
-      "description": "Prepara um bloco de código Markdown.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.code-block@0.3.13.zip",
-          "sha256": "011a6a27375565372df323adf12b8b5ca07e1163d80e207d93284e68b9f1f80c",
-          "size": 11534,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -107,29 +84,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-guard@0.3.12.zip",
           "sha256": "92b36fc38425797702b7bed96d5f2eaf52cda838638564d57f2441242216596e",
           "size": 5668,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.draft-stats": {
-      "name": "Estatísticas do rascunho",
-      "description": "Conta linhas, parágrafos e bytes UTF-8 do texto informado.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-stats@0.3.13.zip",
-          "sha256": "9dc24ca1f4c8ad797596ef2a09a4262e7bb59f19257fd7917aca0a76ec8e636c",
-          "size": 11560,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -202,98 +156,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.13.zip",
           "sha256": "57cd3efa165cbe919fe300c3d317bc6d7a054f69ad71ee5a1633f48919759499",
           "size": 7685,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.line-numbers": {
-      "name": "Numerar linhas",
-      "description": "Adiciona números às linhas da prévia.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.line-numbers@0.3.13.zip",
-          "sha256": "477dcb90407cfb3d1a1253fff1b9f8b77d2c3cd4f09333d514ac608acd1f5f1d",
-          "size": 11538,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.link-inspector": {
-      "name": "Inspecionar links Markdown",
-      "description": "Mostra os destinos de links presentes no texto informado.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.link-inspector@0.3.13.zip",
-          "sha256": "8a0ee0c4a0407d8df5619092af8109028138f6bf3539ab24b9d533d968e3e7c5",
-          "size": 11543,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.list-format": {
-      "name": "Criar listas",
-      "description": "Formata listas com marcadores, números ou tarefas.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.list-format@0.3.13.zip",
-          "sha256": "032a4a7db6a683e3edbb407d836e2fb6e860fec53cc504b5f39332d992f072f5",
-          "size": 11534,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.media-alt": {
-      "name": "Descrição acessível de mídia",
-      "description": "Prepara a descrição de acessibilidade escrita manualmente.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.media-alt@0.3.13.zip",
-          "sha256": "807a8622f4691f3f3d06ce06dc3c45a0fe0fe2603074d137c72cb9d0ad270f10",
-          "size": 11550,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -402,36 +264,13 @@
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.35"
+        "latest": "0.3.36"
       },
       "versions": {
-        "0.3.35": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.35.zip",
-          "sha256": "1f099daa9afd5fbc94a5a7ab3797bf3f2ae37ce376598094dd7867e57b1e443c",
-          "size": 18668,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.quote-tools": {
-      "name": "Formatar citações",
-      "description": "Prepara citações no formato Markdown.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quote-tools@0.3.13.zip",
-          "sha256": "dec074698dd3733ab6a3cecadd9b0e2267ceb090c7aedd47fc4972c1ace88608",
-          "size": 11534,
+        "0.3.36": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.36.zip",
+          "sha256": "da60a67e8bcd879b541f97aea162665ef2cf53942f0005b55f712f134b2607f2",
+          "size": 18672,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -455,75 +294,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-reply@0.3.12.zip",
           "sha256": "7b7a2d835ee2505fcde958b32f7517b5fbd3f317053bc7b9b3fde08019af14a3",
           "size": 3838,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.sort-lines": {
-      "name": "Ordenar linhas",
-      "description": "Organiza linhas em ordem alfabética.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.sort-lines@0.3.13.zip",
-          "sha256": "bde26d2c73e08e90ddd9aabc758135ea9846939f3f8e2cc99dd3d91808c47542",
-          "size": 11526,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.text-spacing": {
-      "name": "Normalizar espaços",
-      "description": "Ajusta espaços e linhas vazias.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.text-spacing@0.3.13.zip",
-          "sha256": "4375a33c0e651bc6860a8d6af77e9321b9b0028d702b87561b2d550a5df4ffa9",
-          "size": 11531,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.text-tools": {
-      "name": "Ferramentas de texto",
-      "description": "Ajusta espaços nas bordas e maiúsculas ou minúsculas.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.text-tools@0.3.13.zip",
-          "sha256": "1e03d2808887063335ecd265a4fe4cc69d6338a12b9550fccc6c53ca409894c3",
-          "size": 11547,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -593,52 +363,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.12.zip",
           "sha256": "9aebc1fc166074c1e8cdb4566ce1b7f477b4254583c575a14485a9d95552fdc2",
           "size": 138139,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.unindent": {
-      "name": "Remover indentação",
-      "description": "Remove a indentação comum de um texto.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.unindent@0.3.13.zip",
-          "sha256": "bafbcaa71f00536fe2091e227a7a29aa24704993bff983ffcab35fa85d3e4132",
-          "size": 11524,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.unique-lines": {
-      "name": "Remover linhas duplicadas",
-      "description": "Remove linhas repetidas preservando a ordem.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.13"
-      },
-      "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.unique-lines@0.3.13.zip",
-          "sha256": "d0966769d2e6b520c34d803cf0b4e6e7a2f8488dfbd4ce5b0b21e9fc372b1edb",
-          "size": 11534,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
