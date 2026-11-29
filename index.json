@@ -540,21 +540,18 @@
       "description": "Editor opcional de cores com prévia, contraste e salvamento local.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.12.zip",
-          "sha256": "133ad6bd2b56b2a9ee9492d2b1946bb515e90ba590641a235bf98ba8a35fe110",
-          "size": 5729,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.13.zip",
+          "sha256": "8e6c408b30dae57f7d1e26173bb41eb81f3658f114004499ad248f7b275467e9",
+          "size": 6795,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
             },
             "discord": {
-              "version": "*"
-            },
-            "valenced.api.themes": {
               "version": "*"
             }
           }
@@ -566,21 +563,18 @@
       "description": "20 temas degradê translúcido estilo Discord Nitro no grupo pluscord-colors do Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.12.zip",
-          "sha256": "7270583affb56ef093a2c60993863d8c16558a1e2a50ddfc2e204d7f2f5ac12c",
-          "size": 420936,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.13.zip",
+          "sha256": "68f36cf5c33c2a58db49a74341140cca5507de9aa477623b8738385fcaa94989",
+          "size": 422448,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
             },
             "discord": {
-              "version": "*"
-            },
-            "valenced.api.themes": {
               "version": "*"
             }
           }
