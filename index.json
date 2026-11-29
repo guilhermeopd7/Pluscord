@@ -465,6 +465,29 @@
           }
         }
       }
+    },
+    "dev.pluscord.session-guard": {
+      "name": "Caixa-Preta da Sessão",
+      "description": "Registra localmente o motivo de logouts inesperados, códigos de queda do Gateway (ex.: 4004), ações exigidas e crashes de plugins — sem salvar tokens.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.13"
+      },
+      "versions": {
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.13.zip",
+          "sha256": "019bf7ab5329d65b1225640baede7e2e04c13d764ac5f53711b6a6de4cb88cbe",
+          "size": 5120,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
