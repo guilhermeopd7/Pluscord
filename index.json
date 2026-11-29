@@ -379,13 +379,13 @@
       "description": "Detecta missões aceitas do Discord, encadeia automaticamente, permite 1x a 4x simultâneas e exibe pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.28"
+        "latest": "0.3.29"
       },
       "versions": {
-        "0.3.28": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.28.zip",
-          "sha256": "fb46d04e4411af3c380fed0ad2297ac56de0172a308a1e0e21068cef7851f6fc",
-          "size": 15311,
+        "0.3.29": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.29.zip",
+          "sha256": "ebf23c76913f4311403f2976ad01f18cf10a6ef19aa55a4a30b64c7fa892b3a9",
+          "size": 15399,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
