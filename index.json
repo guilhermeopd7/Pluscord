@@ -376,16 +376,16 @@
     },
     "dev.pluscord.quest-completer": {
       "name": "Completador de missões",
-      "description": "Detecta missões aceitas do Discord, permite escolher de 1x a 4x missões simultâneas (vídeos, minigames e jogos) com reconexão automática e pílula flutuante.",
+      "description": "Detecta missões aceitas do Discord, encadeia a próxima automaticamente ao concluir, permite 1x a 4x simultâneas e exibe pílula flutuante.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.26"
+        "latest": "0.3.27"
       },
       "versions": {
-        "0.3.26": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.26.zip",
-          "sha256": "f12b8018dace202a9c253a978995b79d6f0fedc19f6c5d87159f6ab8849c78ec",
-          "size": 14387,
+        "0.3.27": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.27.zip",
+          "sha256": "fd33ace8e84f02599f655f16f7dc241babfdab7240244c537fa6bca8b31d1b46",
+          "size": 14451,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
