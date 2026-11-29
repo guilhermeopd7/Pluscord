@@ -471,13 +471,13 @@
       "description": "Registra localmente o motivo de logouts inesperados, códigos de queda do Gateway (ex.: 4004), ações exigidas e crashes de plugins — sem salvar tokens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.13.zip",
-          "sha256": "019bf7ab5329d65b1225640baede7e2e04c13d764ac5f53711b6a6de4cb88cbe",
-          "size": 5120,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.14.zip",
+          "sha256": "bdab4a0efa00e0d38d867c4b2817aa5c0c1e97f05ffb90df4eec46359b375bbd",
+          "size": 5253,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
