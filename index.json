@@ -310,13 +310,13 @@
       "description": "Editor opcional de cores com prévia, contraste e salvamento local.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.16"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.16.zip",
-          "sha256": "fccfed58b50fcea5825eee791ee89773ad209426713fdb045101e16b59fc3317",
-          "size": 7457,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.17.zip",
+          "sha256": "0e9b21a76d43b2fb49434719c3144ee48ca8df02dc96d37e545ef9eb4b37fc07",
+          "size": 7330,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -333,13 +333,13 @@
       "description": "20 temas degradê translúcido estilo Discord Nitro no grupo pluscord-colors do Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.14.zip",
-          "sha256": "5f6e8fa5c1ce7fcb5163c01cccdcd2bf6ecfb844d619342ab999d9065fe1e352",
-          "size": 422642,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.15.zip",
+          "sha256": "4c554ea27d0b111b7379e4df248ab00c8053fbeba1e34132cf5d6866f2de20d3",
+          "size": 422501,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
