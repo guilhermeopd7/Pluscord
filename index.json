@@ -172,13 +172,13 @@
       "description": "Alterna jogos reais detectáveis com limite diário aleatório (3–8/dia), madrugada probabilística (mais chance sex/sáb), sessões curtas/médias/longas e pausas por horário.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.18"
+        "latest": "0.3.19"
       },
       "versions": {
-        "0.3.18": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.18.zip",
-          "sha256": "1380ec295d1843529e8fd7ca9ad77017986ddf6d9fd4c890d771f59156642221",
-          "size": 8370,
+        "0.3.19": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.19.zip",
+          "sha256": "e81f72d39ca6b064497d06731650f30ce4b5ea725bc84c62a9e2f21973f369ff",
+          "size": 8377,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
