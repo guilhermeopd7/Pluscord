@@ -74,16 +74,16 @@
     },
     "dev.pluscord.custom-rpc": {
       "name": "Atividade personalizada",
-      "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos (inclusive direto do chat), cronômetro, botões e múltiplos perfis salvos.",
+      "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.22"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.21.zip",
-          "sha256": "d4127977660fadc554fb83aef109622e74d1a2a8ec48188cf3479acfcbe8db81",
-          "size": 13301,
+        "0.3.22": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.22.zip",
+          "sha256": "4dc9b102f91f60fbd418d4ef292283802ac86630ffe37b18214b229d519bbb1a",
+          "size": 17740,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -402,13 +402,13 @@
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.33"
+        "latest": "0.3.34"
       },
       "versions": {
-        "0.3.33": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.33.zip",
-          "sha256": "b59e5cfabdaaede1ecfa8678117b7bf548e1f6c8532c8b603f35542dd3788fd9",
-          "size": 18070,
+        "0.3.34": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.34.zip",
+          "sha256": "b0098948f4c9c237b4ffcf96d6474391309ce000e12265b4c0a6c5c87c5eb07a",
+          "size": 18567,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
