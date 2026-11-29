@@ -167,6 +167,29 @@
         }
       }
     },
+    "dev.pluscord.game-rotator": {
+      "name": "Rotacionador de jogos",
+      "description": "Alterna automaticamente a atividade do perfil entre jogos reais detectáveis do Discord em intervalos aleatórios (7–30 min) com pausas naturais.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.12"
+      },
+      "versions": {
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.12.zip",
+          "sha256": "bf0557ed7460da5d3507ca7a9d78f09ce0ba5c4a559560b235e7e02192674139",
+          "size": 5935,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.pluscord.hidden-channels": {
       "name": "Canais Ocultos (ShowHiddenChannels)",
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
