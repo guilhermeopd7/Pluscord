@@ -169,16 +169,16 @@
     },
     "dev.pluscord.game-rotator": {
       "name": "Rotacionador de jogos",
-      "description": "Alterna jogos reais detectáveis em ritmo humano de longo prazo (limite diário, descanso noturno 01h–09h, pausas longas e revisitas orgânicas).",
+      "description": "Alterna jogos reais detectáveis com limite diário aleatório (3–8/dia), madrugada probabilística (mais chance sex/sáb), sessões curtas/médias/longas e pausas por horário.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.13.zip",
-          "sha256": "dae3bc86082f0dc9a24ba96aebda16889855829a51c98822c3c267bc9c806062",
-          "size": 7803,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.14.zip",
+          "sha256": "cfe44c3f5e469af4a48b61a375f3a054f7eafb1785f96bcf1703804ae27121ab",
+          "size": 7877,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
