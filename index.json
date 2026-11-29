@@ -241,13 +241,13 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.15.zip",
-          "sha256": "ea8997767a25f2a3ead8ac635cdb89e6d5f4d62c09ac3f3834075889a889c556",
-          "size": 5917,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.16.zip",
+          "sha256": "057fe5a6f139f0b9a20b52e152a7f1be0de4ef4900039ff9a5b553cb06813bd7",
+          "size": 6216,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -402,13 +402,13 @@
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.15.zip",
-          "sha256": "834fa1770466dde06dbba2c4eefb3d97d0212600332039f5899ec1042dfbcf6a",
-          "size": 7384,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.16.zip",
+          "sha256": "be84f207002ee0ede8da8afcc383b32a530371632f3a6a9c89b9e0d58f16388c",
+          "size": 7664,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -425,13 +425,13 @@
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.15.zip",
-          "sha256": "398e80c105c8a9362d72617ee397bae9b7848c4d536cfad6bb734b0117c10d26",
-          "size": 7657,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.16.zip",
+          "sha256": "90caa0cdfada60e20599908f4f47c6e785e28205581ac41182ddd912c4af447c",
+          "size": 7934,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
