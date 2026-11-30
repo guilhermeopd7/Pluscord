@@ -149,13 +149,13 @@
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.14.zip",
-          "sha256": "4b2ff29c52bbe7d0a5341702c7eac477a7b0457049f87cfdc5c948c715cc3f5e",
-          "size": 8717,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.15.zip",
+          "sha256": "46f16663d4d7abdf07c78e3687440a81f950478cfe1289bf7a7937d4c55b34df",
+          "size": 9325,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
