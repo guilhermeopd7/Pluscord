@@ -8,13 +8,13 @@
       "description": "Mostra o tempo mínimo observado da sua conexão no painel de voz e permite simular estimativas nas configurações.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.12.zip",
-          "sha256": "a3e8eb5784f242bdae2954d50da4f0ef5b955cf0b2333dcefb82316c25f32d60",
-          "size": 3137,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.13.zip",
+          "sha256": "b08eaecde5e1d5efe287db12c22f2d41238f5379909f4623c85d9bbaa0992b83",
+          "size": 3126,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -74,16 +74,16 @@
     },
     "dev.pluscord.custom-rpc": {
       "name": "Atividade personalizada",
-      "description": "Personalize a atividade exibida no seu perfil do Discord com nome, tipo, descrição, fotos (inclusive direto do chat), cronômetro, botões e múltiplos perfis salvos.",
+      "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.27"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.21.zip",
-          "sha256": "d4127977660fadc554fb83aef109622e74d1a2a8ec48188cf3479acfcbe8db81",
-          "size": 13301,
+        "0.3.27": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.27.zip",
+          "sha256": "3ba51af292edcb3be9c8a85bd0bb6fa3f29aeb76c7d92f2c327c75f2a1a51a5d",
+          "size": 23729,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -164,18 +164,41 @@
         }
       }
     },
+    "dev.pluscord.game-rotator": {
+      "name": "Rotacionador de jogos",
+      "description": "Alterna jogos reais detectáveis com limite diário aleatório (3–8/dia), madrugada probabilística (mais chance sex/sáb), sessões curtas/médias/longas e pausas por horário.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.24"
+      },
+      "versions": {
+        "0.3.24": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.24.zip",
+          "sha256": "f578dffdefdff4bb8074ab2d1d75bcfeaf60485683e09495bd0c3b0a15a6072e",
+          "size": 11885,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.pluscord.hidden-channels": {
       "name": "Canais Ocultos (ShowHiddenChannels)",
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.13.zip",
-          "sha256": "57cd3efa165cbe919fe300c3d317bc6d7a054f69ad71ee5a1633f48919759499",
-          "size": 7685,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.15.zip",
+          "sha256": "46f16663d4d7abdf07c78e3687440a81f950478cfe1289bf7a7937d4c55b34df",
+          "size": 9325,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -187,90 +210,21 @@
         }
       }
     },
-    "dev.pluscord.line-numbers": {
-      "name": "Numerar linhas",
-      "description": "Adiciona números às linhas da prévia.",
+    "dev.pluscord.native-probe": {
+      "name": "Pluscord Native Probe (experimental)",
+      "description": "Diagnóstico local da ponte Kotlin. Não traduz nem acessa mensagens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.1.3"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.line-numbers@0.3.12.zip",
-          "sha256": "cc89c06e035f35f7cc605062476ef07e22321cd6f710498bdf675d8e4809bdca",
-          "size": 11430,
+        "0.1.3": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.native-probe@0.1.3.zip",
+          "sha256": "7b9a395db615e05a1f9ee394c479b9fd9cc9147e9d93c8c1c06ab8748231dceb",
+          "size": 20299,
           "dependencies": {
             "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.link-inspector": {
-      "name": "Inspecionar links Markdown",
-      "description": "Mostra os destinos de links presentes no texto informado.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.link-inspector@0.3.12.zip",
-          "sha256": "5b984dd8938faa7d8bf3024f61a5c0f6811d285793d43e04987f630229291e7f",
-          "size": 11436,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.list-format": {
-      "name": "Criar listas",
-      "description": "Formata listas com marcadores, números ou tarefas.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.list-format@0.3.12.zip",
-          "sha256": "89b4a7a8852723888b23b3a8f0708494b0b7596a0d8bb9682f6369053c350b6c",
-          "size": 11426,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.media-alt": {
-      "name": "Descrição acessível de mídia",
-      "description": "Prepara a descrição de acessibilidade escrita manualmente.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.media-alt@0.3.12.zip",
-          "sha256": "f494185caa36ff8299d094e573fe05860f1f8efc10d16ddca6fb2ed87bf638bf",
-          "size": 11443,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
+              "version": ">=1.0.0 <2.0.0"
             },
             "discord": {
               "version": "*"
@@ -330,13 +284,13 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.14.zip",
-          "sha256": "b629627e92a9643830d87bc3a76a04bf91ce545d4f27ed225ca5b592feea1253",
-          "size": 5059,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.17.zip",
+          "sha256": "67f5b9a897a62e200302ee4078747c140c8613a731ea68829559bc2b83f3cb16",
+          "size": 7169,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -348,18 +302,18 @@
         }
       }
     },
-    "dev.pluscord.quote-tools": {
-      "name": "Formatar citações",
-      "description": "Prepara citações no formato Markdown.",
+    "dev.pluscord.quest-completer": {
+      "name": "Completador de missões",
+      "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.38"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quote-tools@0.3.12.zip",
-          "sha256": "b3ed16c2ab35534c2b59d355af88431f1a826b1a36f350ae58d7367a440b390a",
-          "size": 11426,
+        "0.3.38": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.38.zip",
+          "sha256": "2154ed4c8dab26145303ce2acf6ed8dac274d42446743edf7bec215a21de18ec",
+          "size": 19810,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -383,75 +337,6 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-reply@0.3.13.zip",
           "sha256": "84a061502b7064e71460ecb1f7e484c1af33311e97046233fd226204455f5593",
           "size": 3918,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.sort-lines": {
-      "name": "Ordenar linhas",
-      "description": "Organiza linhas em ordem alfabética.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.sort-lines@0.3.12.zip",
-          "sha256": "ed9dad8e71a84e700deec0078e9dcc076eeb3665afa9b528dfc73d972947dd5d",
-          "size": 11419,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.text-spacing": {
-      "name": "Normalizar espaços",
-      "description": "Ajusta espaços e linhas vazias.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.text-spacing@0.3.12.zip",
-          "sha256": "e385691ed9894b453e0aeba035d7beac40c31e77fda36259c43f9f052ee0bca8",
-          "size": 11423,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
-    "dev.pluscord.text-tools": {
-      "name": "Ferramentas de texto",
-      "description": "Ajusta espaços nas bordas e maiúsculas ou minúsculas.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.12"
-      },
-      "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.text-tools@0.3.12.zip",
-          "sha256": "57f5e9da18aa189e32dcb408fbf7956819e4c1e28d82ea548fb16781f67b4908",
-          "size": 11440,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -532,18 +417,18 @@
         }
       }
     },
-    "dev.pluscord.unindent": {
-      "name": "Remover indentação",
-      "description": "Remove a indentação comum de um texto.",
+    "dev.pluscord.friend-alerts": {
+      "name": "Alerta de amigos",
+      "description": "Avisa na tela quando amigos escolhidos ficarem online, mudarem de jogo/atividade, entrarem em call ou quando alguém citar palavras-chave.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.unindent@0.3.12.zip",
-          "sha256": "e4080db0e8564ceca79f0d575b0d7bc8f83a8e3ff16e1aff13f13ea572bc9197",
-          "size": 11417,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.13.zip",
+          "sha256": "d4c7bf45f29f432e38af7b02c356350012e65ccf58955ae774fd09e7694db700",
+          "size": 6980,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -555,18 +440,110 @@
         }
       }
     },
-    "dev.pluscord.unique-lines": {
-      "name": "Remover linhas duplicadas",
-      "description": "Remove linhas repetidas preservando a ordem.",
+    "dev.pluscord.voice-log": {
+      "name": "Histórico da Call",
+      "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.19"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.unique-lines@0.3.12.zip",
-          "sha256": "83fabf5c346426a3c6ac2a7c7e8eb7b2f20bb43461026f70e45ad88bf160c6ad",
-          "size": 11426,
+        "0.3.19": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.19.zip",
+          "sha256": "1d52fcc619087d5a0916979a27f1a061ab43ffba7ffd7b0662d8c2ad7a91d907",
+          "size": 10158,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.pluscord.focus-schedule": {
+      "name": "Modo Foco por Horário",
+      "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.29"
+      },
+      "versions": {
+        "0.3.29": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.29.zip",
+          "sha256": "7b85b4e843471f4424f870ee31919099a0b438043d6a44860a417c9742b97ea8",
+          "size": 9609,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.pluscord.activity-stats": {
+      "name": "Meu Resumo no Discord",
+      "description": "Painel local estilo Discord Wrapped com mensagens enviadas, tempo em call, canais mais ativos e DMs mais frequentes (hoje, 7 dias e total).",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.14"
+      },
+      "versions": {
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.activity-stats@0.3.14.zip",
+          "sha256": "de343b67cd1160dc3b3e4e5a758a8e999ff708123d2c25577170f72cf499149a",
+          "size": 5565,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.pluscord.session-guard": {
+      "name": "Caixa-Preta da Sessão",
+      "description": "Registra localmente o motivo de logouts inesperados, códigos de queda do Gateway (ex.: 4004), ações exigidas e crashes de plugins — sem salvar tokens.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.14"
+      },
+      "versions": {
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.14.zip",
+          "sha256": "bdab4a0efa00e0d38d867c4b2817aa5c0c1e97f05ffb90df4eec46359b375bbd",
+          "size": 5253,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.pluscord.role-inspector": {
+      "name": "Inspetor de Cargos & Tags",
+      "description": "Ao tocar em um cargo ou tag no perfil de alguém, abre um menu para copiar o ID ou listar todos os membros do servidor que possuem aquele cargo ou tag.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.14"
+      },
+      "versions": {
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.14.zip",
+          "sha256": "bd6d93177e1488ecc63f96ff5a21ec1b1f9d2c6dfd54d039384a81de926c14c8",
+          "size": 7389,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
