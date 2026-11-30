@@ -488,6 +488,29 @@
           }
         }
       }
+    },
+    "dev.pluscord.role-inspector": {
+      "name": "Inspetor de Cargos & Tags",
+      "description": "Ao tocar em um cargo ou tag no perfil de alguém, abre um menu para copiar o ID ou listar todos os membros do servidor que possuem aquele cargo ou tag.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.13"
+      },
+      "versions": {
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.13.zip",
+          "sha256": "9b1937c745fbd481fc442c5a8c5a2925f51013fdbb619031f8991aee4cadab7a",
+          "size": 6494,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
