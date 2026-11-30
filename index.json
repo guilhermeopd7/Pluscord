@@ -402,13 +402,13 @@
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.18"
+        "latest": "0.3.19"
       },
       "versions": {
-        "0.3.18": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.18.zip",
-          "sha256": "b0e0a195d9b1abc0a6a682c3680a898cc7be029e62964ab3122c624ba3f4523b",
-          "size": 10038,
+        "0.3.19": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.19.zip",
+          "sha256": "1d52fcc619087d5a0916979a27f1a061ab43ffba7ffd7b0662d8c2ad7a91d907",
+          "size": 10158,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
