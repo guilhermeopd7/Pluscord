@@ -425,13 +425,13 @@
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.22"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.21.zip",
-          "sha256": "edad2f2677cbdadd9fef079290fa82c9a10fc712317109a4d0a7b2b9eceb0a5c",
-          "size": 7839,
+        "0.3.22": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.22.zip",
+          "sha256": "00e0504519d855ddb387d8e7924ce34c5dfab9f4fbb6db149cc7c5e527d34171",
+          "size": 7696,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
