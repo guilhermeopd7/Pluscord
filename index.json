@@ -36,8 +36,8 @@
       "versions": {
         "0.3.13": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.cat@0.3.13.zip",
-          "sha256": "ee3af696b3543b38964485ec4e2478db9f766b06c03ca01c5059056cb536198e",
-          "size": 28054,
+          "sha256": "c0338754415536a6dfd7631c83e8a20e97b84fa6f33b70c96944f0f3b8b7fb1b",
+          "size": 28058,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
