@@ -149,13 +149,13 @@
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.13.zip",
-          "sha256": "57cd3efa165cbe919fe300c3d317bc6d7a054f69ad71ee5a1633f48919759499",
-          "size": 7685,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.14.zip",
+          "sha256": "4b2ff29c52bbe7d0a5341702c7eac477a7b0457049f87cfdc5c948c715cc3f5e",
+          "size": 8717,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -241,13 +241,13 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.16"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.16.zip",
-          "sha256": "057fe5a6f139f0b9a20b52e152a7f1be0de4ef4900039ff9a5b553cb06813bd7",
-          "size": 6216,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.17.zip",
+          "sha256": "67f5b9a897a62e200302ee4078747c140c8613a731ea68829559bc2b83f3cb16",
+          "size": 7169,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -264,13 +264,13 @@
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.37"
+        "latest": "0.3.38"
       },
       "versions": {
-        "0.3.37": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.37.zip",
-          "sha256": "b7e812f8d030689a1c0158757ae4e5ca68692742174c445dee702769048ae6d4",
-          "size": 18736,
+        "0.3.38": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.38.zip",
+          "sha256": "2154ed4c8dab26145303ce2acf6ed8dac274d42446743edf7bec215a21de18ec",
+          "size": 19810,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -402,13 +402,13 @@
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.17.zip",
-          "sha256": "318483e65c83b58d30d71931aaff5b1808698fca779cb96c6f263c77ec4539d0",
-          "size": 9098,
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.18.zip",
+          "sha256": "b0e0a195d9b1abc0a6a682c3680a898cc7be029e62964ab3122c624ba3f4523b",
+          "size": 10038,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -425,13 +425,13 @@
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.25"
+        "latest": "0.3.26"
       },
       "versions": {
-        "0.3.25": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.25.zip",
-          "sha256": "1911dd190f64b6ee610dc77469cd04eb843623879d910ff2b6a5cd5c13057d6e",
-          "size": 8505,
+        "0.3.26": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.26.zip",
+          "sha256": "aaef6a945bfc7c1c681cb30d7dc8f77e3bd370f7c5578ae410de3b0d37d9c1ea",
+          "size": 9429,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -494,13 +494,13 @@
       "description": "Ao tocar em um cargo ou tag no perfil de alguém, abre um menu para copiar o ID ou listar todos os membros do servidor que possuem aquele cargo ou tag.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.13.zip",
-          "sha256": "9b1937c745fbd481fc442c5a8c5a2925f51013fdbb619031f8991aee4cadab7a",
-          "size": 6494,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.14.zip",
+          "sha256": "bd6d93177e1488ecc63f96ff5a21ec1b1f9d2c6dfd54d039384a81de926c14c8",
+          "size": 7389,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
