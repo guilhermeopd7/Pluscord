@@ -430,7 +430,7 @@
       "versions": {
         "0.3.27": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.27.zip",
-          "sha256": "d5ef022ff386efd1b2f55aa5a32b7a0ff7626f1e3f08155033fcde61d82f442f",
+          "sha256": "40db3c69798ccbd05f14d030fb4d360d27f3911878cc6a219410a1f91fc590b8",
           "size": 8711,
           "dependencies": {
             "valenced.api": {
