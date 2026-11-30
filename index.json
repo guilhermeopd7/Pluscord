@@ -50,26 +50,11 @@
       }
     },
     "dev.pluscord.custom-rpc": {
-      "name": "Atividade personalizada",
-      "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.25"
-      },
-      "versions": {
-        "0.3.25": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.25.zip",
-          "sha256": "600fe427521fdba8d1aba845b5d49bb43f060100f0a597c28f31ea5a7367d192",
-          "size": 21033,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
+      "0.3.26": {
+        "name": "Atividade personalizada",
+        "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
+        "author": "Pluscord",
+        "sha256": "ab361900f1713a9390e866926b365f16903becec167ecf0a9ab33f67b195d732"
       }
     },
     "dev.pluscord.draft-guard": {
