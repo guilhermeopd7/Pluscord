@@ -327,16 +327,16 @@
     },
     "dev.pluscord.themes": {
       "name": "Pluscord Themes",
-      "description": "20 temas degradê translúcido estilo Discord Nitro no grupo pluscord-colors do Valenced.",
+      "description": "20 temas degradês únicos com direções, estilos e paletas distintas no grupo pluscord-colors do Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.17.zip",
-          "sha256": "f2eb18807a91db4358ec31c0517bea4ff138211c3ee30f02e157eb1bbcad116a",
-          "size": 423540,
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.18.zip",
+          "sha256": "3a4406a85cf06e31fe3c0d53ec1db49a751f4317be762cc041cd8f76aad66b46",
+          "size": 2159615,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
