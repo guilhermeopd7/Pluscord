@@ -379,13 +379,26 @@
       "description": "Glossário local, motor offline quando disponível e tradução manual opcional por servidor HTTPS configurado.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
         "0.3.14": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.14.zip",
           "sha256": "981d3c35a70ac82c288ddeb910fed9dd93415acac239e0a134213e5e7e7c3fda",
           "size": 137131,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.15.zip",
+          "sha256": "f05e513f4d06e8306a7c9db9705a35ee8b8b63d5090e378d323201650917353e",
+          "size": 138504,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -645,13 +658,26 @@
       "description": "Converte moedas para Reais (com cotação atualizada), fusos horários para seu horário local e medidas/temperatura direto no chat ou ao segurar uma mensagem.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.10"
+        "latest": "0.3.11"
       },
       "versions": {
         "0.3.10": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.10.zip",
           "sha256": "745572fdcbd2246bd13802d65ed04ed163bbb3fefc792e73306134faa6b5efb8",
           "size": 8771,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.11": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.11.zip",
+          "sha256": "18aaab0fad672c09256b2579221616d2482afaf7d6db2682f2d48962f6a3782a",
+          "size": 8844,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
