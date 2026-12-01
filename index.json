@@ -639,6 +639,29 @@
           }
         }
       }
+    },
+    "dev.pluscord.smart-converter": {
+      "name": "Conversor Inteligente",
+      "description": "Converte moedas para Reais (com cotação atualizada), fusos horários para seu horário local e medidas/temperatura direto no chat ou ao segurar uma mensagem.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.10"
+      },
+      "versions": {
+        "0.3.10": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.10.zip",
+          "sha256": "745572fdcbd2246bd13802d65ed04ed163bbb3fefc792e73306134faa6b5efb8",
+          "size": 8771,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
