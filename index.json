@@ -330,13 +330,13 @@
       "description": "20 temas degradês únicos com direções, estilos e paletas distintas no grupo pluscord-colors do Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.18"
+        "latest": "0.3.19"
       },
       "versions": {
-        "0.3.18": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.18.zip",
-          "sha256": "3a4406a85cf06e31fe3c0d53ec1db49a751f4317be762cc041cd8f76aad66b46",
-          "size": 2159615,
+        "0.3.19": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.19.zip",
+          "sha256": "4fdde52f89bc80c8a110e912ce1bacf36f4a9aecb5c236feaa9d7554472f374e",
+          "size": 2159666,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
