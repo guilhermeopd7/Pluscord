@@ -537,13 +537,13 @@
       "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com atalho CL direto no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.14.zip",
-          "sha256": "caf75aa920bbbea5da8e9df6d78f3aa10e1b4bb33aace352f73ac1092437df36",
-          "size": 9579,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.15.zip",
+          "sha256": "e311501e531b13fdea6230f067eca2c80705a0cd258ec0d3da2cdc78a5d4dc3b",
+          "size": 9666,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -560,13 +560,13 @@
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.13.zip",
-          "sha256": "3efb87a5657d086c1d1c8c1d89bd0b64ac8c600298719184f4c5b048a6ce344d",
-          "size": 5087,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.14.zip",
+          "sha256": "6e6358dd0c6d05994e4327be368c7d04579e97f576b4a322120cbb097640fd01",
+          "size": 5132,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
