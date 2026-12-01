@@ -90,6 +90,7 @@ https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/index.json
 - **Canais Ocultos** — Exibe canais restritos do servidor na lista com tópico, última atividade, modo lento e cargos com acesso.
 
 ### Voz, Estatísticas e Diagnóstico
+- **Fake Deafen & Mute** — Permite aparecer ensurdecido ou mutado em chamadas de voz enquanto continua ouvindo e falando normalmente.
 - **Cronômetro de chamadas aprimorado** — Mostra o tempo mínimo observado da sua conexão no painel de voz.
 - **Histórico da Call** — Registra localmente quem entrou, saiu, abriu live ou câmera na chamada, com tempo de permanência.
 - **Meu Resumo no Discord** — Painel local estilo *Wrapped* com mensagens enviadas, tempo em call, canais mais ativos e DMs frequentes.
