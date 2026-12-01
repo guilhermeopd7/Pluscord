@@ -77,13 +77,13 @@
       "description": "Recupera rascunhos próprios no chat, com backup automático local experimental e opcional.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-guard@0.3.14.zip",
-          "sha256": "9a203db5069fae3f0c2a936f25a24feed78c44f5fe6d878272ce7caa9ee8c1e8",
-          "size": 5755,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-guard@0.3.15.zip",
+          "sha256": "b9b664d20799a5d1d6adfe16d6aeda0e45f5695c83bfc60d82f521753b90a09e",
+          "size": 5757,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
