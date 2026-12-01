@@ -91,6 +91,7 @@ https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/index.json
 
 ### Voz, Estatísticas e Diagnóstico
 - **Fake Deafen & Mute** — Permite aparecer ensurdecido ou mutado em chamadas de voz enquanto continua ouvindo e falando normalmente.
+- **Sons do Discord PC** — Toca no celular os sons clássicos do Discord de computador (notificação de mensagem, menção/DM, entrar/sair da call, mute/deafen e live).
 - **Cronômetro de chamadas aprimorado** — Mostra o tempo mínimo observado da sua conexão no painel de voz.
 - **Histórico da Call** — Registra localmente quem entrou, saiu, abriu live ou câmera na chamada, com tempo de permanência.
 - **Meu Resumo no Discord** — Painel local estilo *Wrapped* com mensagens enviadas, tempo em call, canais mais ativos e DMs frequentes.
