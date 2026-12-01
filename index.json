@@ -238,13 +238,26 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.23"
+        "latest": "0.3.24"
       },
       "versions": {
         "0.3.23": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.23.zip",
           "sha256": "6907f6ca60e46a34d6136b4544fca0a85aa0a0bdb9ab2ca948b48d1304582186",
           "size": 8443,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.24": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.24.zip",
+          "sha256": "aed06d4fda6799a42a0b9c0bf66354476cc4cb99fd8d65c85f5b96c1cb568ed3",
+          "size": 8407,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
