@@ -287,13 +287,26 @@
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.39"
+        "latest": "0.3.40"
       },
       "versions": {
         "0.3.39": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.39.zip",
           "sha256": "675b16805b6397100c3dc7a5ea5d4281c41506d9167de19b4d562fd661bfb229",
           "size": 19558,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.40": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.40.zip",
+          "sha256": "5e36cf88b9aba34ab61e18e39cbf1baaaa492237c91bd7c30d94d899cee1c893",
+          "size": 20384,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
