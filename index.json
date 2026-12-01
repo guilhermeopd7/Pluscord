@@ -261,13 +261,13 @@
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.38"
+        "latest": "0.3.39"
       },
       "versions": {
-        "0.3.38": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.38.zip",
-          "sha256": "2154ed4c8dab26145303ce2acf6ed8dac274d42446743edf7bec215a21de18ec",
-          "size": 19810,
+        "0.3.39": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.39.zip",
+          "sha256": "675b16805b6397100c3dc7a5ea5d4281c41506d9167de19b4d562fd661bfb229",
+          "size": 19558,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -560,13 +560,13 @@
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.14.zip",
-          "sha256": "6e6358dd0c6d05994e4327be368c7d04579e97f576b4a322120cbb097640fd01",
-          "size": 5132,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.15.zip",
+          "sha256": "154f6564acddd58113c92d7c8384009af939f17cb1434dae57bcab932940b512",
+          "size": 5440,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
