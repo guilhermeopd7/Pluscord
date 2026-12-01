@@ -534,16 +534,16 @@
     },
     "dev.pluscord.message-cleaner": {
       "name": "Limpar Minhas Mensagens",
-      "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou canal de servidor, com seletor de velocidade por risco de bloqueio, filtro opcional por palavra e pausa automática contra limite do Discord.",
+      "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com atalho CL direto no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.13.zip",
-          "sha256": "5def7f0bf0b3cb3751984902cd13591b43f1c50959e07e3cd48055deea41ee1e",
-          "size": 7730,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.14.zip",
+          "sha256": "caf75aa920bbbea5da8e9df6d78f3aa10e1b4bb33aace352f73ac1092437df36",
+          "size": 9579,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -557,16 +557,16 @@
     },
     "dev.pluscord.fake-deafen": {
       "name": "Fake Deafen & Mute",
-      "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente.",
+      "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.12.zip",
-          "sha256": "5f7c8a6a7657181cd2e41ec7c41ac207eecb88ee023b45c9321f0ccf186206ef",
-          "size": 4287,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.13.zip",
+          "sha256": "3efb87a5657d086c1d1c8c1d89bd0b64ac8c600298719184f4c5b048a6ce344d",
+          "size": 5087,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
