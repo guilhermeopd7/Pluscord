@@ -101,3 +101,9 @@ https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/index.json
 - **Colocar foto da galeria na Atividade personalizada:** envie a foto em qualquer chat (por exemplo, um servidor privado seu), segure na mensagem e toque em **Usar foto na atividade** para definir como foto grande ou pequena em 1 toque.
 - **Privacidade:** os plugins salvam preferências, notas e históricos apenas localmente no seu dispositivo.
 - **Problemas após atualizar:** se alguma tela antiga ficar em cache, feche o Discord completamente nos apps recentes e abra novamente.
+
+---
+
+## Suporte e relato de erros
+
+Encontrou algum erro, bug ou tem alguma sugestão para os plugins do Pluscord? Me chama direto no Discord: **`@sobrevoar`**
