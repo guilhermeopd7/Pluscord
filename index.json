@@ -534,16 +534,16 @@
     },
     "dev.pluscord.message-cleaner": {
       "name": "Limpar Minhas Mensagens",
-      "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com atalho CL direto no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
+      "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com ícone nativo no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.15.zip",
-          "sha256": "e311501e531b13fdea6230f067eca2c80705a0cd258ec0d3da2cdc78a5d4dc3b",
-          "size": 9666,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.16.zip",
+          "sha256": "d745d2cef2f46a9c1c752d7b7c1a3e725de5dacb6040055c59c89404a9d04608",
+          "size": 14378,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
