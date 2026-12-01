@@ -379,7 +379,7 @@
       "description": "Glossário local, motor offline quando disponível e tradução manual opcional por servidor HTTPS configurado.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
         "0.3.14": {
@@ -425,6 +425,19 @@
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.17.zip",
           "sha256": "9f0cf0e767346fb9eb666319780a91ea59ab77d4a43a54923ce8bb8ff9a0c70d",
           "size": 138945,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.18.zip",
+          "sha256": "46add6beb8bf080ec06d559b1f483b680b5060f16cc1d2a2bca2d2a4ab2d8116",
+          "size": 138918,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
