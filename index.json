@@ -560,13 +560,13 @@
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.15.zip",
-          "sha256": "154f6564acddd58113c92d7c8384009af939f17cb1434dae57bcab932940b512",
-          "size": 5440,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.16.zip",
+          "sha256": "79c996a4e61aec0f8b206eff8fad9ffbbb0e85c4a66c777507811b0632eb9623",
+          "size": 5453,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
