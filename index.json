@@ -508,6 +508,29 @@
           }
         }
       }
+    },
+    "dev.pluscord.global-search": {
+      "name": "Busca Global de Mensagens",
+      "description": "Pesquise palavras ou frases em todos os servidores em que você está de uma só vez, com filtro opcional por autor, proteção contra limite de requisições e atalho para abrir a mensagem.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.12"
+      },
+      "versions": {
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.global-search@0.3.12.zip",
+          "sha256": "f7d855788047428967b87635e5ed4f757ab1180999b20fbeae4729b5af02af5c",
+          "size": 6850,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }

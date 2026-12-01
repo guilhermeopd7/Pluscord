@@ -79,6 +79,7 @@ https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/index.json
 - **Alerta de amigos** — Avisa na tela quando amigos escolhidos ficarem online, mudarem de atividade, entrarem em call ou citarem palavras-chave.
 
 ### Utilidades e Produtividade
+- **Busca Global de Mensagens** — Pesquisa uma palavra ou frase em todos os servidores em que você está de uma vez, com filtro opcional por autor e botão para ir direto à mensagem.
 - **Tradutor Pluscord** — Tradução de mensagens ao segurar na mensagem, com glossário local, modo offline quando disponível e suporte a servidor HTTPS opcional.
 - **Notas pessoais** — Bloco de anotações editável salvo localmente no aparelho.
 - **Rascunhos salvos** — Recupera e protege rascunhos de mensagens no chat com backup local opcional.
