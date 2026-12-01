@@ -580,16 +580,16 @@
     },
     "dev.pluscord.pc-sounds": {
       "name": "Sons do Discord PC",
-      "description": "Toca os sons clássicos do Discord de PC no celular: notificação de mensagem, menção/DM, entrada e saída em call, mute/deafen e teste de cada som nas configurações.",
+      "description": "Toca os sons clássicos do Discord de PC no celular em DMs, pings/menções, chamadas de voz e transmissões, sem tocar em canais públicos aleatórios.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.12.zip",
-          "sha256": "1f5c8af0dd39dde081c9bba4a284401ed10d56cd6439fec7f2fccad5ba71df03",
-          "size": 4868,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.13.zip",
+          "sha256": "340b5e1fbb96c74518d7571e80f1e574613bc2093aa72d969d39df87051aca45",
+          "size": 4854,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
