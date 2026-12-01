@@ -238,13 +238,13 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.22"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.21.zip",
-          "sha256": "85a2a38d6fe9f87c11fb54e8018ebf5612dcce82f8d9e0a07dc7b09680d68709",
-          "size": 7380,
+        "0.3.22": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.22.zip",
+          "sha256": "c9b70083f45b8b86350fdca92d7cfd37342e4d83411611fc8cf0c34f2e12f4ce",
+          "size": 8233,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -560,13 +560,36 @@
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.19"
+        "latest": "0.3.20"
       },
       "versions": {
-        "0.3.19": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.19.zip",
-          "sha256": "bdfa5d33fa80106c84471eadb0f4a502f8334d0f141aca1b81ec65a7945629ff",
-          "size": 6783,
+        "0.3.20": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.20.zip",
+          "sha256": "498bb78e286ba51d365785adb65d36bcbc0426878baff58560879a1fe91370f7",
+          "size": 7097,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.pluscord.pc-sounds": {
+      "name": "Sons do Discord PC",
+      "description": "Toca os sons clássicos do Discord de PC no celular: notificação de mensagem, menção/DM, entrada e saída em call, mute/deafen e teste de cada som nas configurações.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.12"
+      },
+      "versions": {
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.12.zip",
+          "sha256": "1f5c8af0dd39dde081c9bba4a284401ed10d56cd6439fec7f2fccad5ba71df03",
+          "size": 4868,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
