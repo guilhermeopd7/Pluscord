@@ -376,13 +376,26 @@
       "description": "Avisa na tela quando amigos escolhidos ficarem online, mudarem de jogo/atividade, entrarem em call ou quando alguém citar palavras-chave.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
         "0.3.13": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.13.zip",
           "sha256": "d4c7bf45f29f432e38af7b02c356350012e65ccf58955ae774fd09e7694db700",
           "size": 6980,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.14.zip",
+          "sha256": "0a5bb1645a5969cc85120e8c2a5400a565d2cb7f1682d4acb8eb39bbf7c6b922",
+          "size": 9774,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
