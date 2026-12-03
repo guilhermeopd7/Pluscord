@@ -118,29 +118,6 @@
         }
       }
     },
-    "dev.pluscord.game-rotator": {
-      "name": "Rotacionador de jogos",
-      "description": "Alterna jogos reais detectáveis com limite diário aleatório (3–8/dia), madrugada probabilística (mais chance sex/sáb), sessões curtas/médias/longas e pausas por horário.",
-      "author": "Pluscord",
-      "channels": {
-        "latest": "0.3.24"
-      },
-      "versions": {
-        "0.3.24": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.game-rotator@0.3.24.zip",
-          "sha256": "f578dffdefdff4bb8074ab2d1d75bcfeaf60485683e09495bd0c3b0a15a6072e",
-          "size": 11885,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        }
-      }
-    },
     "dev.pluscord.hidden-channels": {
       "name": "Canais Ocultos (ShowHiddenChannels)",
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
