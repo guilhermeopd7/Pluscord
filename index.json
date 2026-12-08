@@ -606,13 +606,13 @@
       "description": "Oculta nomes, apelidos e fotos de perfil na tela com 1 toque pelo ícone nativo no topo de DMs e canais de servidor antes de tirar print ou gravar a tela.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.11"
+        "latest": "0.3.12"
       },
       "versions": {
-        "0.3.11": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.privacy-mode@0.3.11.zip",
-          "sha256": "9669d4fea33ebc659bc4f4c769fe54ee1944cae9d2317d4a9d4a1817e189d53c",
-          "size": 6500,
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.privacy-mode@0.3.12.zip",
+          "sha256": "c5dc9af42211dfe53ea321bf3ef80a77b48aa434eabf22e135b90c6912ea4083",
+          "size": 7597,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
