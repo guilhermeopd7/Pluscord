@@ -218,45 +218,6 @@
         "latest": "0.3.26"
       },
       "versions": {
-        "0.3.23": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.23.zip",
-          "sha256": "6907f6ca60e46a34d6136b4544fca0a85aa0a0bdb9ab2ca948b48d1304582186",
-          "size": 8443,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.24": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.24.zip",
-          "sha256": "aed06d4fda6799a42a0b9c0bf66354476cc4cb99fd8d65c85f5b96c1cb568ed3",
-          "size": 8407,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.25": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.25.zip",
-          "sha256": "5f4b89de1bff3b3a123e7ac906546ff988f7ac7551f68febf1bea60a72cb6312",
-          "size": 8520,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
         "0.3.26": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.26.zip",
           "sha256": "64969eea7f3e5a10786fd56665bf9d271a70c6869c66783b86db4de50943c8b6",
@@ -280,19 +241,6 @@
         "latest": "0.3.40"
       },
       "versions": {
-        "0.3.39": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.39.zip",
-          "sha256": "675b16805b6397100c3dc7a5ea5d4281c41506d9167de19b4d562fd661bfb229",
-          "size": 19558,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
         "0.3.40": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.40.zip",
           "sha256": "5e36cf88b9aba34ab61e18e39cbf1baaaa492237c91bd7c30d94d899cee1c893",
@@ -385,97 +333,6 @@
         "latest": "0.3.21"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.14.zip",
-          "sha256": "981d3c35a70ac82c288ddeb910fed9dd93415acac239e0a134213e5e7e7c3fda",
-          "size": 137131,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.15.zip",
-          "sha256": "f05e513f4d06e8306a7c9db9705a35ee8b8b63d5090e378d323201650917353e",
-          "size": 138504,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.16.zip",
-          "sha256": "1161d7647d98f0efeb5c98700a3f0e1a53ca222dc27202f826e75290565dc065",
-          "size": 138783,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.17.zip",
-          "sha256": "9f0cf0e767346fb9eb666319780a91ea59ab77d4a43a54923ce8bb8ff9a0c70d",
-          "size": 138945,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.18": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.18.zip",
-          "sha256": "46add6beb8bf080ec06d559b1f483b680b5060f16cc1d2a2bca2d2a4ab2d8116",
-          "size": 138918,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.19": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.19.zip",
-          "sha256": "15580afe9987f8ea58f4e1a4c22b41f3e7cdc2fda324af18a18fc03e5373b3e8",
-          "size": 139112,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
-        "0.3.20": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.20.zip",
-          "sha256": "4e80318ba0ac92168e91eaf7e02aad3dab8e3062a192f3255598e24bd609e71f",
-          "size": 139742,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
         "0.3.21": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.21.zip",
           "sha256": "11199954d3922b843659fdbbdd6aff037f043674f99ab2ea7230d9355f2bd39b",
@@ -499,19 +356,6 @@
         "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.13.zip",
-          "sha256": "d4c7bf45f29f432e38af7b02c356350012e65ccf58955ae774fd09e7694db700",
-          "size": 6980,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            }
-          }
-        },
         "0.3.14": {
           "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.14.zip",
           "sha256": "0a5bb1645a5969cc85120e8c2a5400a565d2cb7f1682d4acb8eb39bbf7c6b922",
@@ -742,10 +586,10 @@
         "latest": "0.3.11"
       },
       "versions": {
-        "0.3.10": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.10.zip",
-          "sha256": "745572fdcbd2246bd13802d65ed04ed163bbb3fefc792e73306134faa6b5efb8",
-          "size": 8771,
+        "0.3.11": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.11.zip",
+          "sha256": "18aaab0fad672c09256b2579221616d2482afaf7d6db2682f2d48962f6a3782a",
+          "size": 8844,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -754,11 +598,21 @@
               "version": "*"
             }
           }
-        },
-        "0.3.11": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.11.zip",
-          "sha256": "18aaab0fad672c09256b2579221616d2482afaf7d6db2682f2d48962f6a3782a",
-          "size": 8844,
+        }
+      }
+    },
+    "dev.pluscord.privacy-mode": {
+      "name": "Modo Print & Privacidade",
+      "description": "Oculta nomes, apelidos e fotos de perfil na tela com 1 toque (no topo do chat ou botão flutuante) antes de tirar print ou gravar a tela.",
+      "author": "Pluscord",
+      "channels": {
+        "latest": "0.3.10"
+      },
+      "versions": {
+        "0.3.10": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.privacy-mode@0.3.10.zip",
+          "sha256": "e373abf33763864c2b388a95863fe5664becfeb9da3310db5af19cae4a85fce3",
+          "size": 4916,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
