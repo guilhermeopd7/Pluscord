@@ -8,13 +8,13 @@
       "description": "Mostra o tempo mínimo observado da sua conexão no painel de voz e permite simular estimativas nas configurações.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.13.zip",
-          "sha256": "b08eaecde5e1d5efe287db12c22f2d41238f5379909f4623c85d9bbaa0992b83",
-          "size": 3126,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.call-timer@0.3.14.zip",
+          "sha256": "045abfba14a2c165ff3d076c674100fa1fff343a9cb5cc004b4e8057a19ead3c",
+          "size": 3142,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -24,20 +24,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "PhoneCallIcon"
     },
     "dev.pluscord.cat": {
       "name": "Mascote interativo",
       "description": "Nove mascotes, incluindo Nero (Secre) em sprites PNG 48×48, com ações temáticas, carinho a até 12 FPS e sobreposição no Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.cat@0.3.14.zip",
-          "sha256": "78db3279ae88594138b59483d6629d569de7addf5990634fcf900cfe9bbe7847",
-          "size": 28142,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.cat@0.3.15.zip",
+          "sha256": "4c19b96a5ff0678ce1273fb1c464bbd948deb29be713cb247b03322952fb3204",
+          "size": 28236,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -47,20 +48,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "EmojiSmilingFaceWithHeartsIcon"
     },
     "dev.pluscord.custom-rpc": {
       "name": "Atividade personalizada",
       "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.27"
+        "latest": "0.3.28"
       },
       "versions": {
-        "0.3.27": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.27.zip",
-          "sha256": "3ba51af292edcb3be9c8a85bd0bb6fa3f29aeb76c7d92f2c327c75f2a1a51a5d",
-          "size": 23729,
+        "0.3.28": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.28.zip",
+          "sha256": "af261332ba7895f6ca448e21b4a53b597e01e0b4c6c4507c12130111105909e0",
+          "size": 23746,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -70,20 +72,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "UnknownGameIcon"
     },
     "dev.pluscord.draft-guard": {
       "name": "Rascunhos salvos",
       "description": "Recupera rascunhos próprios no chat, com backup automático local experimental e opcional.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-guard@0.3.15.zip",
-          "sha256": "b9b664d20799a5d1d6adfe16d6aeda0e45f5695c83bfc60d82f521753b90a09e",
-          "size": 5757,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.draft-guard@0.3.16.zip",
+          "sha256": "d4be3dfae53153bebc51449b5102ed98d3d59e353174a7dcb74d5d240d5a21f6",
+          "size": 5779,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -93,43 +96,48 @@
             }
           }
         }
-      }
+      },
+      "icon": "ChatCheckIcon"
     },
     "dev.pluscord.fonts": {
       "name": "Pluscord Fontes & Emojis",
       "description": "11 fontes (itálico, pixel art, manuscrita, cyberpunk e modernas), 4 pacotes de ícones e 3 pacotes de emojis no Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fonts@0.3.13.zip",
-          "sha256": "ae5f3ee7edfc5e026da3c7bcac5bf64abd8d642b8de95b427f11e99d06edf1e6",
-          "size": 1605819,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fonts@0.3.14.zip",
+          "sha256": "008a05230f92823cc44e4a91130fac3449a1760d7a266ccddfe32d9be5586d5e",
+          "size": 1609569,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
             },
             "discord": {
               "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
             }
           }
         }
-      }
+      },
+      "icon": "LettersIcon"
     },
     "dev.pluscord.hidden-channels": {
       "name": "Canais Ocultos (ShowHiddenChannels)",
       "description": "Mostra canais ocultos do servidor na lista (estilo Vencord) com tópico, última mensagem, modo lento e cargos com acesso.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.15.zip",
-          "sha256": "46f16663d4d7abdf07c78e3687440a81f950478cfe1289bf7a7937d4c55b34df",
-          "size": 9325,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.hidden-channels@0.3.16.zip",
+          "sha256": "171c515a86bb9b7539b3721349da12f22803beefb2cc9c6b39ef438cd8b38451",
+          "size": 9338,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -139,43 +147,43 @@
             }
           }
         }
-      }
+      },
+      "icon": "ChannelListIcon"
     },
     "dev.pluscord.native-probe": {
       "name": "Pluscord Native Probe (experimental)",
       "description": "Diagnóstico local da ponte Kotlin. Não traduz nem acessa mensagens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.1.3"
+        "latest": "0.1.4"
       },
       "versions": {
-        "0.1.3": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.native-probe@0.1.3.zip",
-          "sha256": "7b9a395db615e05a1f9ee394c479b9fd9cc9147e9d93c8c1c06ab8748231dceb",
-          "size": 20299,
+        "0.1.4": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.native-probe@0.1.4.zip",
+          "sha256": "5f0127013c922409a747ae0f81faa65a6ba4a626cd5ff2b2bbd44bd4e4f90cf7",
+          "size": 20312,
           "dependencies": {
             "valenced.api": {
               "version": ">=1.0.0 <2.0.0"
             },
-            "discord": {
-              "version": "*"
-            }
+            "discord": {}
           }
         }
-      }
+      },
+      "icon": "BeakerIcon"
     },
     "dev.pluscord.personal-notes": {
       "name": "Notas pessoais",
       "description": "Anotações locais editáveis, sem sincronização.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.personal-notes@0.3.14.zip",
-          "sha256": "bbe7b5ec340561d7f5f0719d01854d59b6c9a468011abdc0500d88509364178a",
-          "size": 2663,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.personal-notes@0.3.15.zip",
+          "sha256": "0d8ce7e05f8d28a0ead94b67823838aa7741af8e3c187bbb22a33b0ec5906753",
+          "size": 2675,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -185,20 +193,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "FileIcon"
     },
     "dev.pluscord.platform-indicators": {
       "name": "Indicadores de plataforma",
       "description": "Mostra os dispositivos informados pela presença atual do Discord, sem armazenar histórico.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.platform-indicators@0.3.13.zip",
-          "sha256": "2c215033fe7ff10b08c45fdbd69a0e38f1f35773b9da53ad7a421025847aa90f",
-          "size": 6158,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.platform-indicators@0.3.14.zip",
+          "sha256": "338260128bebe469bbba3c5a878eeaeab0adcdc8b41e36facd623878c010f5a5",
+          "size": 6177,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -208,20 +217,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "AppsIcon"
     },
     "dev.pluscord.profile-tools": {
       "name": "Atalhos de Perfil & Snowflake",
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.26"
+        "latest": "0.3.27"
       },
       "versions": {
-        "0.3.26": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.26.zip",
-          "sha256": "64969eea7f3e5a10786fd56665bf9d271a70c6869c66783b86db4de50943c8b6",
-          "size": 8606,
+        "0.3.27": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.27.zip",
+          "sha256": "fd9e3370e4777fa3503873be56f423ec85b273d6b9d40f30c5b062b852832111",
+          "size": 8620,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -231,20 +241,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "UserCircleIcon"
     },
     "dev.pluscord.quest-completer": {
       "name": "Completador de missões",
       "description": "Auto-aceita missões novas, agenda horários aleatórios orgânicos ao longo do dia (com botão Forçar agora), 1x–4x simultâneas e pílula flutuante arrastável.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.40"
+        "latest": "0.3.41"
       },
       "versions": {
-        "0.3.40": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.40.zip",
-          "sha256": "5e36cf88b9aba34ab61e18e39cbf1baaaa492237c91bd7c30d94d899cee1c893",
-          "size": 20384,
+        "0.3.41": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.quest-completer@0.3.41.zip",
+          "sha256": "ab01b786d482189fc0fb5577509adbcf8824ceedb35547fcf452147ddd47504a",
+          "size": 20396,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -254,20 +265,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "AwardIcon"
     },
     "dev.pluscord.smart-reply": {
       "name": "Respostas rápidas",
       "description": "Salva modelos próprios e insere o texto escolhido no editor do chat, sem enviar.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-reply@0.3.13.zip",
-          "sha256": "352501cce4530ba950cfa0d4968b6749a6299bfe4414dcdac6689c520499da37",
-          "size": 3918,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-reply@0.3.14.zip",
+          "sha256": "f58dbf437f1fd9fb63071d722e13b39d5fa1aedc56e67d644821160c5bc2122b",
+          "size": 3936,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -277,66 +289,75 @@
             }
           }
         }
-      }
+      },
+      "icon": "ChatIcon"
     },
     "dev.pluscord.theme-custom": {
       "name": "Meu tema personalizado",
       "description": "Editor opcional de cores com prévia, contraste e salvamento local.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.20"
+        "latest": "0.3.21"
       },
       "versions": {
-        "0.3.20": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.20.zip",
-          "sha256": "6602713e3e9f470f8056d8f5c36b3af91d73f0ccd40a60556d37f7a8e497be0e",
-          "size": 8316,
+        "0.3.21": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.theme-custom@0.3.21.zip",
+          "sha256": "c581f98622a0abc4a7d64e16f6c5882da949252f2521cf08ffc21db00871049c",
+          "size": 8339,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
             },
             "discord": {
               "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
             }
           }
         }
-      }
+      },
+      "icon": "PaintbrushThinIcon"
     },
     "dev.pluscord.themes": {
       "name": "Pluscord Themes",
       "description": "20 temas degradês únicos com direções, estilos e paletas distintas no grupo pluscord-colors do Valenced.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.23"
+        "latest": "0.3.24"
       },
       "versions": {
-        "0.3.23": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.23.zip",
-          "sha256": "17f5dec811e3bbb9638ca6be2f084c944da90f41fa53e41e2dac1b0c1a64844b",
-          "size": 2161183,
+        "0.3.24": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.themes@0.3.24.zip",
+          "sha256": "ef265f95d87d73481aa1362d2b9c432e8af1e0fa90e52c05d18db6106af096da",
+          "size": 2161227,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
             },
             "discord": {
               "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
             }
           }
         }
-      }
+      },
+      "icon": "PaintPaletteIcon"
     },
     "dev.pluscord.translate": {
       "name": "Tradutor Pluscord",
       "description": "Glossário local, motor offline quando disponível e tradução manual opcional por servidor HTTPS configurado.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.22"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.21.zip",
-          "sha256": "11199954d3922b843659fdbbdd6aff037f043674f99ab2ea7230d9355f2bd39b",
-          "size": 140690,
+        "0.3.22": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.translate@0.3.22.zip",
+          "sha256": "f347aece36a8ade332aaf39a05637c7a15a421c416b5b174ac1637190f4668a2",
+          "size": 140703,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -346,20 +367,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "ReactionIcon"
     },
     "dev.pluscord.friend-alerts": {
       "name": "Alerta de amigos",
       "description": "Avisa na tela quando amigos escolhidos ficarem online, mudarem de jogo/atividade, entrarem em call ou quando alguém citar palavras-chave.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.14.zip",
-          "sha256": "0a5bb1645a5969cc85120e8c2a5400a565d2cb7f1682d4acb8eb39bbf7c6b922",
-          "size": 9774,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.friend-alerts@0.3.15.zip",
+          "sha256": "2dbf04130455d4de09e742253db73a24e6c9163069e4db511c378f95b1b31a48",
+          "size": 9786,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -369,20 +391,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "StarIcon"
     },
     "dev.pluscord.voice-log": {
       "name": "Histórico da Call",
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.20"
+        "latest": "0.3.21"
       },
       "versions": {
-        "0.3.20": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.20.zip",
-          "sha256": "7e585b65d122baadbe8fa64b01456a0d7744f8b92653fe21be1da537768efc08",
-          "size": 14344,
+        "0.3.21": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.21.zip",
+          "sha256": "13b3233565db39c0fb2e6ab920039f81e9a5b803520d3fb373cb9cf5d024816a",
+          "size": 14356,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -392,20 +415,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "PhoneCallIcon"
     },
     "dev.pluscord.focus-schedule": {
       "name": "Modo Foco por Horário",
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.30"
+        "latest": "0.3.31"
       },
       "versions": {
-        "0.3.30": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.30.zip",
-          "sha256": "7e4cd8c54ffba6b717aca8a7ecb58028873a9817a64737f45a095e86215c7969",
-          "size": 12513,
+        "0.3.31": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.31.zip",
+          "sha256": "871329354f33eba1e3d91a591c1fce7639148dd45a01545a197c5902a1db8c57",
+          "size": 12529,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -415,20 +439,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "ClockWarningIcon"
     },
     "dev.pluscord.activity-stats": {
       "name": "Meu Resumo no Discord",
       "description": "Painel local estilo Discord Wrapped com mensagens enviadas, tempo em call, canais mais ativos e DMs mais frequentes (hoje, 7 dias e total).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.activity-stats@0.3.15.zip",
-          "sha256": "8ebe7d645f662370f86d18660975e3c0c4c18ee5723b33e3b059d225ead24229",
-          "size": 9108,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.activity-stats@0.3.16.zip",
+          "sha256": "b8b7acc1f125cea71c20ee89f6f30a6b4ab70c6c8261bec6b8f7872458a613dd",
+          "size": 9118,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -438,20 +463,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "PollsIcon"
     },
     "dev.pluscord.session-guard": {
       "name": "Caixa-Preta da Sessão",
       "description": "Registra localmente o motivo de logouts inesperados, códigos de queda do Gateway (ex.: 4004), ações exigidas e crashes de plugins — sem salvar tokens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.15.zip",
-          "sha256": "d1d893a75d27513966e04feac140a33cc4e2ead3af99427aae01136e5f0f9151",
-          "size": 9325,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.16.zip",
+          "sha256": "f3523cacb383d022142f49dbedb358235d13bdc59f2b6b64ebf14314b5ef1241",
+          "size": 9338,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -461,20 +487,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "WrenchIcon"
     },
     "dev.pluscord.role-inspector": {
       "name": "Inspetor de Cargos & Tags",
       "description": "Ao tocar em um cargo ou tag no perfil de alguém, abre um menu para copiar o ID ou listar todos os membros do servidor que possuem aquele cargo ou tag.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.14.zip",
-          "sha256": "bd6d93177e1488ecc63f96ff5a21ec1b1f9d2c6dfd54d039384a81de926c14c8",
-          "size": 7389,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.15.zip",
+          "sha256": "123b1b7c91b84f162ef8496f0bf880975fb4325ca4047cfd1bffde75c22e3269",
+          "size": 7395,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -484,20 +511,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "AtIcon"
     },
     "dev.pluscord.global-search": {
       "name": "Busca Global de Mensagens",
       "description": "Pesquise palavras ou frases em todos os servidores em que você está de uma só vez, com filtro opcional por autor, proteção contra limite de requisições e atalho para abrir a mensagem.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.12"
+        "latest": "0.3.13"
       },
       "versions": {
-        "0.3.12": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.global-search@0.3.12.zip",
-          "sha256": "f7d855788047428967b87635e5ed4f757ab1180999b20fbeae4729b5af02af5c",
-          "size": 6850,
+        "0.3.13": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.global-search@0.3.13.zip",
+          "sha256": "42e228d10a9868d1731ebbc6b66fbfb781bed86852889455de1e2818db615298",
+          "size": 6889,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -507,20 +535,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "icon-search"
     },
     "dev.pluscord.message-cleaner": {
       "name": "Limpar Minhas Mensagens",
       "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com ícone nativo no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.16"
+        "latest": "0.3.17"
       },
       "versions": {
-        "0.3.16": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.16.zip",
-          "sha256": "d745d2cef2f46a9c1c752d7b7c1a3e725de5dacb6040055c59c89404a9d04608",
-          "size": 14378,
+        "0.3.17": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.17.zip",
+          "sha256": "31ac6011a341e84e6f18451cbaf73a419b215cb7faa4c2fa59b1aa896a44e3d8",
+          "size": 14472,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -530,20 +559,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "ChatXIcon"
     },
     "dev.pluscord.fake-deafen": {
       "name": "Fake Deafen & Mute",
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.21"
+        "latest": "0.3.22"
       },
       "versions": {
-        "0.3.21": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.21.zip",
-          "sha256": "7793b5e3a94559069b7b2980f1dd07e489b8c5b0379e01f69433cde35afbfd15",
-          "size": 6084,
+        "0.3.22": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.22.zip",
+          "sha256": "3746ea3e829f91c83948af0d7513e02753bc09a87d1bce2ba57ded33d0c44cda",
+          "size": 6112,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -553,20 +583,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "DenyIcon"
     },
     "dev.pluscord.pc-sounds": {
       "name": "Sons do Discord PC",
       "description": "Toca os sons clássicos do Discord de PC no celular em DMs, pings/menções (inclusive por cargo), entrada/saída e mute/deafen seu ou de outras pessoas na call.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.14.zip",
-          "sha256": "dd6d61789ecf0f8e7b0d855717e2c2b9cda207872bdb591dbb1034f610788672",
-          "size": 5276,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.15.zip",
+          "sha256": "8d141ccb5872361dcda6554ca2691bbcf3055ed92ea4c73f868a5e1674c28396",
+          "size": 5311,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -576,20 +607,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "SuperReactionIcon"
     },
     "dev.pluscord.smart-converter": {
       "name": "Conversor Inteligente",
       "description": "Converte moedas para Reais (com cotação atualizada), fusos horários para seu horário local e medidas/temperatura direto no chat ou ao segurar uma mensagem.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.11"
+        "latest": "0.3.12"
       },
       "versions": {
-        "0.3.11": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.11.zip",
-          "sha256": "18aaab0fad672c09256b2579221616d2482afaf7d6db2682f2d48962f6a3782a",
-          "size": 8844,
+        "0.3.12": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.smart-converter@0.3.12.zip",
+          "sha256": "1e5322e2de456cdb37689f027044acbac415931312745f4e01787a5f40ec9b09",
+          "size": 8860,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -599,20 +631,21 @@
             }
           }
         }
-      }
+      },
+      "icon": "PencilSparkleIcon"
     },
     "dev.pluscord.privacy-mode": {
       "name": "Modo Print & Privacidade",
       "description": "Oculta nomes, apelidos e fotos de perfil na tela com 1 toque pelo ícone nativo no topo de DMs e canais de servidor antes de tirar print ou gravar a tela.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.13"
+        "latest": "0.3.14"
       },
       "versions": {
-        "0.3.13": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.privacy-mode@0.3.13.zip",
-          "sha256": "3be4090d640dd0bea6bcf4b58059ede1f03e8d84983f207baeadd7cdb13141cb",
-          "size": 6731,
+        "0.3.14": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.privacy-mode@0.3.14.zip",
+          "sha256": "4cfa49935de0983aa18aa3ab44f92a92096f1e2db1c9b27bf4c72ec496995841",
+          "size": 6742,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -622,7 +655,8 @@
             }
           }
         }
-      }
+      },
+      "icon": "EyeIcon"
     }
   }
 }
