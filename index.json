@@ -376,13 +376,13 @@
       "description": "Registra localmente quem entrou, saiu, abriu live ou câmera na sua chamada de voz, com tempo de permanência e toasts opcionais.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.19"
+        "latest": "0.3.20"
       },
       "versions": {
-        "0.3.19": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.19.zip",
-          "sha256": "1d52fcc619087d5a0916979a27f1a061ab43ffba7ffd7b0662d8c2ad7a91d907",
-          "size": 10158,
+        "0.3.20": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.voice-log@0.3.20.zip",
+          "sha256": "7e585b65d122baadbe8fa64b01456a0d7744f8b92653fe21be1da537768efc08",
+          "size": 14344,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -399,13 +399,13 @@
       "description": "Alterna seu status automaticamente para Não Perturbe ou Invisível em horários programados ou por temporizador rápido (30m/1h/2h).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.29"
+        "latest": "0.3.30"
       },
       "versions": {
-        "0.3.29": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.29.zip",
-          "sha256": "7b85b4e843471f4424f870ee31919099a0b438043d6a44860a417c9742b97ea8",
-          "size": 9609,
+        "0.3.30": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.focus-schedule@0.3.30.zip",
+          "sha256": "7e4cd8c54ffba6b717aca8a7ecb58028873a9817a64737f45a095e86215c7969",
+          "size": 12513,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -422,13 +422,13 @@
       "description": "Painel local estilo Discord Wrapped com mensagens enviadas, tempo em call, canais mais ativos e DMs mais frequentes (hoje, 7 dias e total).",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.activity-stats@0.3.14.zip",
-          "sha256": "de343b67cd1160dc3b3e4e5a758a8e999ff708123d2c25577170f72cf499149a",
-          "size": 5565,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.activity-stats@0.3.15.zip",
+          "sha256": "8ebe7d645f662370f86d18660975e3c0c4c18ee5723b33e3b059d225ead24229",
+          "size": 9108,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -445,13 +445,13 @@
       "description": "Registra localmente o motivo de logouts inesperados, códigos de queda do Gateway (ex.: 4004), ações exigidas e crashes de plugins — sem salvar tokens.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.14"
+        "latest": "0.3.15"
       },
       "versions": {
-        "0.3.14": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.14.zip",
-          "sha256": "bdab4a0efa00e0d38d867c4b2817aa5c0c1e97f05ffb90df4eec46359b375bbd",
-          "size": 5253,
+        "0.3.15": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.session-guard@0.3.15.zip",
+          "sha256": "d1d893a75d27513966e04feac140a33cc4e2ead3af99427aae01136e5f0f9151",
+          "size": 9325,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
