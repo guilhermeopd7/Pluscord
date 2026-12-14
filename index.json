@@ -657,6 +657,30 @@
         }
       },
       "icon": "EyeIcon"
+    },
+    "dev.pluscord.sticker-preview": {
+      "name": "Preview de Figurinhas",
+      "description": "Transforma links de figurinhas do Discord (ex.: Fake Nitro) em imagens visuais diretamente no chat no seu celular.",
+      "author": "Pluscord",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "0.1.0"
+      },
+      "versions": {
+        "0.1.0": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.sticker-preview@0.1.0.zip",
+          "sha256": "ee4252578c9252973cdd70541bd0fc5339f54debca9de6bd4d79fa052e6f8b21",
+          "size": 6580,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
