@@ -688,13 +688,13 @@
       "author": "Pluscord",
       "icon": "ImageIcon",
       "channels": {
-        "latest": "0.1.1"
+        "latest": "0.1.2"
       },
       "versions": {
-        "0.1.1": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.media-sender@0.1.1.zip",
-          "sha256": "ed5c6b45b9051be0ccd10b053d83409d374fe69efc2d45f49cfd4acfb93445ee",
-          "size": 9811,
+        "0.1.2": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.media-sender@0.1.2.zip",
+          "sha256": "a8f3312cce068711a84c6bd02acd9719e8f3ec4ce6072c741417fd3daa9af879",
+          "size": 10043,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
