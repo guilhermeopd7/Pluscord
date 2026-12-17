@@ -681,6 +681,30 @@
           }
         }
       }
+    },
+    "dev.pluscord.media-sender": {
+      "name": "Anexar Figurinhas, GIFs & Emojis",
+      "description": "Envia links de figurinhas, emojis e GIFs como anexos reais (imagem/GIF) nos canais onde você tem permissão para enviar arquivos, via /midia ou automaticamente no envio.",
+      "author": "Pluscord",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "0.1.0"
+      },
+      "versions": {
+        "0.1.0": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.media-sender@0.1.0.zip",
+          "sha256": "25d5c2e6c4187cb55ee7bdaa92aec96493408e11128ed9cd498aae8dff417f4c",
+          "size": 9723,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
