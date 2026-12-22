@@ -56,13 +56,13 @@
       "description": "Personalize a atividade do perfil com modelos temáticos aleatórios (Spotify com troca de música e histórico real, YouTube, Live, Código, Jogos), fotos próprias, cronômetro e perfis salvos.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.30"
+        "latest": "0.3.31"
       },
       "versions": {
-        "0.3.30": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.30.zip",
-          "sha256": "a37069c65f5544c017f82f8468eadb8032fd4e3a7ddd974a3e4dcf10a13582cd",
-          "size": 27601,
+        "0.3.31": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.custom-rpc@0.3.31.zip",
+          "sha256": "b5a4ae2c7a142113937b0f54b9a80d67f7acdf76ba001eed1cbb56d98c3f8340",
+          "size": 27624,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -225,13 +225,13 @@
       "description": "Exibe Ver avatar em HD, Ver banner em HD e Perfil & Snowflake no menu de três pontinhos (•••) do perfil, além de inspetor offline de IDs.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.29"
+        "latest": "0.3.30"
       },
       "versions": {
-        "0.3.29": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.29.zip",
-          "sha256": "63e7a1b2f775a55cd4e35f38421a30630ec2b47af07ffa661fb5f975bac119b3",
-          "size": 12287,
+        "0.3.30": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.profile-tools@0.3.30.zip",
+          "sha256": "de17f0051d2884ada158b9ae01e1c38c5e7b81b6902990b18490a50fdb23e796",
+          "size": 12302,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -495,13 +495,13 @@
       "description": "Ao tocar em um cargo ou tag no perfil de alguém, abre um menu para copiar o ID ou listar todos os membros do servidor que possuem aquele cargo ou tag.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.17.zip",
-          "sha256": "e59f63bed7d2a056a78a9486336e7f0d8d5e2d2ae24833dc7c88753515356b46",
-          "size": 12028,
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.role-inspector@0.3.18.zip",
+          "sha256": "c6c05ab4d6c582db114128b4b0733e865c68e8d4fb8c63ae92e34c8e44605769",
+          "size": 12278,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -519,13 +519,13 @@
       "description": "Pesquise palavras ou frases em todos os servidores em que você está de uma só vez, com filtro opcional por autor, proteção contra limite de requisições e atalho para abrir a mensagem.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.15"
+        "latest": "0.3.16"
       },
       "versions": {
-        "0.3.15": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.global-search@0.3.15.zip",
-          "sha256": "ee1c12e739b163902f057d482a922284780654c60fde8b0b88efacaedf243863",
-          "size": 10956,
+        "0.3.16": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.global-search@0.3.16.zip",
+          "sha256": "e325ae04637c149f6abafc937c50c580d244bb8b464e65a8ef6cc0b14574bbe5",
+          "size": 10978,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -543,13 +543,13 @@
       "description": "Apague automaticamente suas próprias mensagens em qualquer DM ou servidor, com ícone nativo no topo da DM, seletor de velocidade por risco e pausa automática contra limite do Discord.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.19"
+        "latest": "0.3.20"
       },
       "versions": {
-        "0.3.19": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.19.zip",
-          "sha256": "0648cd45532319d458a30f730b8ca411f0621c5842a4b432f756cc8b0b10a633",
-          "size": 17466,
+        "0.3.20": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.message-cleaner@0.3.20.zip",
+          "sha256": "c78a75cd1e3674e3c46e3f58ab9729820ede13cc45bb1e49919cfb4fd05289fb",
+          "size": 17484,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -567,13 +567,13 @@
       "description": "Apareça ensurdecido (Fake Deafen) ou mutado (Fake Mute) em chamadas de voz enquanto continua ouvindo e falando normalmente, com atalho direto no painel da call abaixo de Mostrar chat.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.24"
+        "latest": "0.3.25"
       },
       "versions": {
-        "0.3.24": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.24.zip",
-          "sha256": "08957f46765597a4e4229ff6f3617febc6e6a9dd2b961ee43d2994fa7cd96448",
-          "size": 10571,
+        "0.3.25": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.fake-deafen@0.3.25.zip",
+          "sha256": "18948e3a7892ebfed9e50fefd9fb84e0dd2fff2b9e4e90adb53611539583601d",
+          "size": 10594,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -591,13 +591,13 @@
       "description": "Toca os sons clássicos do Discord de PC no celular em DMs, pings/menções (inclusive por cargo), entrada/saída e mute/deafen seu ou de outras pessoas na call.",
       "author": "Pluscord",
       "channels": {
-        "latest": "0.3.17"
+        "latest": "0.3.18"
       },
       "versions": {
-        "0.3.17": {
-          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.17.zip",
-          "sha256": "afcc94921956796a21ddb9e117e034748929990b3cea2de1b8e835d99ad94620",
-          "size": 9323,
+        "0.3.18": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.pc-sounds@0.3.18.zip",
+          "sha256": "5bda241f7dcbca17e030c5ce0096bce3820768711747074d8f476cce28d94439",
+          "size": 9341,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
