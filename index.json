@@ -705,6 +705,30 @@
           }
         }
       }
+    },
+    "dev.pluscord.open-profile": {
+      "name": "Abrir Perfil por ID",
+      "description": "Abre diretamente o perfil de qualquer usuário pelo ID (mesmo desconhecido / fora do cache), via comando /abrirperfil, menção/ID ou colando nas configurações.",
+      "author": "Pluscord",
+      "icon": "UserCircleIcon",
+      "channels": {
+        "latest": "0.1.0"
+      },
+      "versions": {
+        "0.1.0": {
+          "url": "https://raw.githubusercontent.com/guilhermeopd7/Pluscord/main/pool/dev.pluscord.open-profile@0.1.0.zip",
+          "sha256": "b1da0ed8cd1b218600b7de7df9406241410911ca9b3f0ef323b8ea99219632cf",
+          "size": 4678,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
